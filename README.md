@@ -17,12 +17,13 @@ Staff warehouse sparepart di Honda Cengkareng, Tangerang. Saya membuat aplikasi 
 
 | Proyek | Keterangan | Stack | Commit saya |
 | --- | --- | --- | ---: |
-| total-paket-app | Rekap paket gudang | TypeScript | 303 |
-| GarudaWeb | Client web untuk server game GarudaPS | JavaScript | 36 |
+| [Paket iRexus](https://paket.irexus.site) | Aplikasi produktivitas gudang untuk picker, checker, packer, logistik, dan atasan | Next.js, TypeScript | 303 |
+| [Play Garuda](https://login.gtpscache.site/play/) | Client web untuk server game GarudaPS | JavaScript | 36 |
+| crateam2 | KPI Karyawan, dashboard produktivitas dan kehadiran tim gudang | Next.js, TypeScript | 10 |
 | irexus-discord | Bot Discord iRexus | JavaScript | 8 |
 | pickup-instant | Penyimpanan dan pickup order instant: scan resi, alokasi rak, cetak label | Rust | 2 |
 | iRexus-Bot-rs | Bot WhatsApp untuk grup, utilitas, dan unduh media | Rust | 2 |
 
-Proyek lain: Rack Code Printer (virtual printer yang menambahkan kode rak ke resi marketplace) dan iRexus-MD (bot WhatsApp untuk lacak resi dan arsip foto paket).
+Proyek lain: Rack Code Printer, virtual printer yang menambahkan kode rak ke resi marketplace.
 
 Sehari-hari memakai Rust, TypeScript, JavaScript, dan Python.

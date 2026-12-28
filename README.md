@@ -1,6 +1,6 @@
 # Mahardika Ramadan Siregar
 
-Staff warehouse sparepart di Honda Cengkareng, Tangerang. Saya membuat aplikasi dan bot untuk pekerjaan gudang, dan ikut mengembangkan ixo, browser desktop berbasis Rust.
+Staff warehouse sparepart di Honda Cengkareng, Tangerang. Saya membuat aplikasi dan bot untuk pekerjaan gudang, dan menjadi pemilik bersama ixo, browser desktop berbasis Rust.
 
 [Portofolio](https://dika.garudaps.com) | [LinkedIn](https://linkedin.com/in/mahardika-ramadhan-siregar)
 
